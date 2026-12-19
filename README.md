@@ -1,2 +1,2 @@
-
-<img width="600" height="600" alt="13614" src="https://github.com/user-attachments/assets/09c6901d-1498-44a9-a72c-0e3212e76a67" />
+<p align="center">
+  <img width="250" height="250" alt="tumblr_3f7525a5ce547c8531a0b298bd266cc3_d64317e5_250" src="https://github.com/user-attachments/assets/c77963b5-421b-4351-bd39-52559669a15f" />
